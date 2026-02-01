@@ -1,0 +1,13 @@
+{
+  "name": "food-ordering-app",
+  "version": "1.0.0",
+  "description": "Full stack food ordering application with RBAC",
+  "scripts": {
+    "dev:backend": "cd backend && npm run start:dev",
+    "dev:frontend": "cd frontend && npm run dev",
+    "install:all": "cd backend && npm install && cd ../frontend && npm install"
+  },
+  "keywords": ["food-ordering", "rbac", "nextjs", "nestjs"],
+  "author": "",
+  "license": "ISC"
+}
